@@ -24,6 +24,7 @@ requirements:
   host:
     - r-base
     - r-cli
+    - r-dplyr
     - r-dendextend
     - r-ggforce
     - r-geomtextpath
@@ -34,11 +35,16 @@ requirements:
     - r-igraph
     - r-patchwork
     - r-proxyc
+    - r-matrix
+    - r-rlang
+    - r-scales
     - r-reshape2
-    - r-thisutils >=0.5.0
+    - r-thisutils >=0.5.4
+    - r-withr
   run:
     - r-base
     - r-cli
+    - r-dplyr
     - r-dendextend
     - r-ggforce
     - r-geomtextpath
@@ -49,8 +55,12 @@ requirements:
     - r-igraph
     - r-patchwork
     - r-proxyc
+    - r-matrix
+    - r-rlang
+    - r-scales
     - r-reshape2
-    - r-thisutils >=0.5.0
+    - r-thisutils >=0.5.4
+    - r-withr
 
 test:
   commands:
