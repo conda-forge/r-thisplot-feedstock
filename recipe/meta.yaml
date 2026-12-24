@@ -3,7 +3,7 @@
 
 package:
   name: r-thisplot
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: bd6906d881a271401315c23e5623b80147d88a356a8d2ea75c599303472ec514
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
